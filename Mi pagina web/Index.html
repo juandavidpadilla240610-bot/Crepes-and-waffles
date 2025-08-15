@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crepes and Waffles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Encabezado -->
+   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crepes and Waffles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Crepes and Waffles</h1>
+    </header>
+
+
+        <div class="hero animado" id="inicio">
+            <h2>Bienvenido a Crepes and Waffles</h2>
+            <p>La mejor experiencia gastronómica de la ciudad</p>
+            <a href="#reserva" class="btn">Reservar Mesa</a>
+        </div>
+    </header>
+
+    <!-- Sección Menú -->
+    <section class="menu-section animado" id="menu-seccion">
+        <h2>Nuestro Menú</h2>
+
+        <h3>Entrantes</h3>
+        <div class="menu-grid">
+            <div class="menu-item">
+
+                <img src=IMG/IMAGEN 1.avif alt="Bruschetta">
+                <h4>Bruschetta</h4>
+                <p>Pan artesanal con tomate, albahaca y aceite de oliva.</p>
+                <span>$15.000</span>
+            </div>
+            <div class="menu-item">
+
+                <img src=IMG/IMAGEN 2.jpg alt="Sopa de tomate">
+                <h4>Sopa de Tomate</h4>
+                <p>Crema suave de tomate con toque de albahaca fresca.</p>
+                <span>$18.000</span>
+            </div>
+            <div class="menu-item">
+
+                <img src=IMG/IMAGEN 3.jpg alt="Ensalada caprese">
+                <h4>Ensalada Caprese</h4>
+                <p>Tomate, mozzarella fresca y pesto.</p>
+                <span>$20.000</span>
+            </div>
+        </div>
+
+        <h3>Platos Fuertes</h3>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src=IMG/pizza-margarita.jpg alt="Pizza Margarita">
+                <h4>Pizza Margarita</h4>
+                <p>Queso mozzarella, tomate y albahaca fresca.</p>
+                <span>$25.000</span>
+            </div>
+            <div class="menu-item">
+
+                <img src=IMG/IMAGEN 5.png alt="Pasta Carbonara">
+                <h4>Pasta Carbonara</h4>
+                <p>Pasta artesanal con salsa cremosa y tocineta.</p>
+                <span>$30.000</span>
+            </div>
+            <div class="menu-item">
+                <img src=IMG/IMAGEN 6.webp alt="Salmón a la plancha">
+                <h4>Salmón a la Plancha</h4>
+                <p>Servido con vegetales frescos y salsa de limón.</p>
+                <span>$38.000</span>
+            </div>
+        </div>
+
+        <h3>Postres</h3>
+        <div class="menu-grid">
+            <div class="menu-item">
+
+                <img src=IMG/IMAGEN 7.webp alt="Cheesecake">
+                <h4>Cheesecake de Fresa</h4>
+                <p>Suave pastel de queso con mermelada casera.</p>
+                <span>$15.000</span>
+            </div>
+            <div class="menu-item">
+
+                <img src=IMG/IMAGEN 8.jpg alt="Brownie con helado">
+                <h4>Brownie con Helado</h4>
+                <p>Brownie de chocolate con helado de vainilla.</p>
+                <span>$18.000</span>
+            </div>
+        </div>
+
+        <h3>Bebidas</h3>
+        <div class="menu-grid">
+            <div class="menu-item">
+
+                <img src=IMG/IMAGEN 9.jpg alt="Limonada natural">
+                <h4>Limonada Natural</h4>
+                <p>Refrescante limonada hecha al momento.</p>
+                <span>$8.000</span>
+            </div>
+            <div class="menu-item">
+
+                <img src=IMG/IMAGEN 10.webp alt="Café espresso">
+                <h4>Café Espresso</h4>
+                <p>Intenso y aromático café colombiano.</p>
+                <span>$7.000</span>
+            </div>
+        </div>
+    </section>    
+   
+<section style="padding: 40px 0; background-color: #f9f9f9;">
+    <h2 style="color: var(--color-dorado); font-size: 2rem; margin-bottom: 20px;">Conoce nuestra historia</h2>
+    <div style="display: flex; justify-content: center;">
+        <iframe width="800" height="450"
+            src="https://www.youtube.com/embed/-zMOKJ1eLCA"
+            title="Video Crepes and Waffles"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+
+
+
+    <!-- Formulario de reservas -->
+    <section class="reserva animado" id="reserva">
+        <h2>Reserva tu Mesa</h2>
+        <form id="formReserva">
+            <input type="text" placeholder="Nombre" required>
+            <input type="tel" placeholder="Teléfono" required>
+            <input type="date" required>
+            <input type="time" required>
+            <input type="number" placeholder="Número de personas" min="1" required>
+            <button type="submit">Enviar Reserva</button>
+        </form>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contacto animado" id="contacto">
+        <h2>Contacto</h2>
+        <p>📍 Calle 123 #45-67, Bogotá</p>
+        <p>📞 +57 300 123 4567</p>
+        <p>📧 reservas@crepesandwaffles.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Crepes and Waffles - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

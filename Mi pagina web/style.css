@@ -1,0 +1,97 @@
+/* Centrar todo el texto por defecto */
+body {
+    text-align: center;
+}
+/* Paleta de colores */
+:root {
+    --color-cafe: #4b2e2b;
+    --color-dorado: #c89b3c;
+    --color-crema: #f8f1e7;
+}
+
+/* Fondo general */
+body {
+    font-family: 'Georgia', serif;
+    background-color: var(--color-crema);
+    color: var(--color-cafe);
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+header {
+    background-color: var(--color-cafe);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 28px;
+    letter-spacing: 2px;
+    border-bottom: 4px solid var(--color-dorado);
+}
+
+/* Menú */
+nav {
+    background-color: var(--color-dorado);
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+}
+nav ul li {
+    margin: 0 15px;
+}
+nav ul li a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Secciones */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+h2 {
+    color: var(--color-cafe);
+    font-size: 26px;
+    border-bottom: 2px solid var(--color-dorado);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Menú de comidas */
+.menu-item {
+    background-color: white;
+    border: 1px solid var(--color-dorado);
+    border-radius: 8px;
+    padding: 15px;
+    margin: 15px;
+    display: inline-block;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+.menu-item img {
+    width: 100%;
+    border-radius: 6px;
+}
+.menu-item h3 {
+    color: var(--color-cafe);
+}
+.menu-item p {
+    font-size: 14px;
+    color: #5a4b47;
+}
+.menu-item span {
+    color: var(--color-dorado);
+    font-weight: bold;
+    font-size: 18px;
+}
+
